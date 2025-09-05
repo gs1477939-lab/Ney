@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Site de Edits TikTok</title>
+<style>
+  body { font-family: Arial, sans-serif; background: #222; color: #fff; margin: 0; padding: 20px; }
+  header { text-align: center; margin-bottom: 20px; }
+  h1 { font-size: 2em; margin: 0; }
+  section { margin-bottom: 30px; }
+  button { padding: 10px 20px; background: #ff3; border: none; cursor: pointer; margin-top: 10px; border-radius: 5px; font-weight: bold; }
+  button:hover { background: #fc0; }
+  #videoPreview { width: 100%; max-width: 600px; height: auto; margin-top: 20px; background: #000; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Editor TikTok Profissional</h1>
+  <p>Crie vídeos incríveis direto no seu navegador!</p>
+</header>
+
+<!-- Área de upload -->
+<section>
+  <h2>Upload do Vídeo</h2>
+  <input type="file" id="videoUpload" accept="video/*" />
+</section>
+
+<!-- Área de edição (futuro) -->
+<section>
+  <h2>Editor de Vídeo</h2>
+  <video id="videoPreview" controls></video>
+  <br />
+  <button onclick="addMusic()">Adicionar Música</button>
+  <button onclick="addEffects()">Aplicar Efeito</button>
+  <button onclick="exportarVideo()">Exportar Vídeo</button>
+</section>
+
+<!-- Biblioteca de efeitos e músicas (futuro) -->
+<section>
+  <h2>Biblioteca de Efeitos & Músicas</h2>
+  <p>Ainda em desenvolvimento...</p>
+</section>
+
+<script>
+  // Variável global do vídeo
+  let videoFile;
+
+  // Carregar vídeo ao fazer upload
+  document.getElementById('videoUpload').addEventListener('change', function(e) {
+    const file = e.target.files[0];
+    if (file) {
+      const url = URL.createObjectURL(file);
+      document.getElementById('videoPreview').src = url;
+      videoFile = file;
+    }
+  });
+
+  // Função para adicionar música
+  function addMusic() {
+    alert('Adicionar música — implementar aqui');
+  }
+
+  // Função para aplicar efeito
+  function addEffects() {
+    alert('Aplicar efeito — implementar aqui');
+  }
+
+  // Função para exportar o vídeo
+  function exportarVideo() {
+    alert('Exportar vídeo — implementar aqui');
+  }
+</script>
+
+</body>
+</html>
